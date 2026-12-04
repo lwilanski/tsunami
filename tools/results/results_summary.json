@@ -1,0 +1,130 @@
+{
+ "seabed": {
+  "z_min": 0.0,
+  "z_max": 1.3,
+  "shelf": 1.1470588235294117,
+  "seamount": 1.3,
+  "bank": 0.9992156862745099,
+  "min_depth_at_rest": 0.7
+ },
+ "cross_section": {
+  "step": 800,
+  "crest_flat_j": 118,
+  "crest_flat_u": 2.251020385648492,
+  "crest_seabed_j": 113,
+  "crest_seabed_u": 2.3554395734508895,
+  "crest_flat_x": 9.21875,
+  "crest_seabed_x": 8.828125,
+  "z_under_crest": 1.131764705882353
+ },
+ "max_seamount": {
+  "seabed_u": 2.4348433375449403,
+  "seabed_step": 460,
+  "flat_u": 2.377476607836781,
+  "flat_step": 440,
+  "amplitude_ratio": 1.1519742641455661
+ },
+ "max_shelf": {
+  "seabed_u": 2.4052196328532327,
+  "seabed_step": 600,
+  "flat_u": 2.3337204313768023,
+  "flat_step": 540,
+  "amplitude_ratio": 1.2142487985570802
+ },
+ "max_bank": {
+  "seabed_u": 2.397970806567586,
+  "seabed_step": 500,
+  "flat_u": 2.3565988272493668,
+  "flat_step": 500,
+  "amplitude_ratio": 1.1160182708320803
+ },
+ "arrival_right_seabed": {
+  "step": 960,
+  "u": 2.322139774642834
+ },
+ "arrival_right_flat": {
+  "step": 800,
+  "u": 2.23962522744408
+ },
+ "arrival_left_seabed": {
+  "step": 820,
+  "u": 2.2329646245556853
+ },
+ "arrival_left_flat": {
+  "step": 820,
+  "u": 2.2365605074808057
+ },
+ "points": {
+  "seamount_top": {
+   "i": 32,
+   "j": 35,
+   "z": 1.3,
+   "seabed_t": 0.657,
+   "seabed_u": 2.4041470609973183,
+   "flat_t": 0.6,
+   "flat_u": 2.316649013416591,
+   "amplitude_ratio": 1.2763250282596426
+  },
+  "behind_seamount": {
+   "i": 18,
+   "j": 22,
+   "z": 0.14784313725490197,
+   "seabed_t": 1.0230000000000001,
+   "seabed_u": 2.3153336193046,
+   "flat_t": 0.917,
+   "flat_u": 2.2302909743869908,
+   "amplitude_ratio": 1.369283447360381
+  },
+  "bank_ridge": {
+   "i": 98,
+   "j": 36,
+   "z": 0.9992156862745099,
+   "seabed_t": 0.64,
+   "seabed_u": 2.355190544113073,
+   "flat_t": 0.614,
+   "flat_u": 2.311708275661462,
+   "amplitude_ratio": 1.1394966763694017
+  },
+  "shelf": {
+   "i": 64,
+   "j": 120,
+   "z": 1.1470588235294117,
+   "seabed_t": 0.963,
+   "seabed_u": 2.322541256405318,
+   "flat_t": 0.807,
+   "flat_u": 2.2404938638581364,
+   "amplitude_ratio": 1.3411621038097674
+  },
+  "shelf_edge": {
+   "i": 64,
+   "j": 100,
+   "z": 0.9380392156862746,
+   "seabed_t": 0.518,
+   "seabed_u": 2.4287044539624265,
+   "flat_t": 0.483,
+   "flat_u": 2.3622741326197922,
+   "amplitude_ratio": 1.1833703136965428
+  },
+  "left_side": {
+   "i": 64,
+   "j": 7,
+   "z": 0.0,
+   "seabed_t": 0.8240000000000001,
+   "seabed_u": 2.233290570872561,
+   "flat_t": 0.8240000000000001,
+   "flat_u": 2.2368272194379517,
+   "amplitude_ratio": 0.9850665452485401
+  }
+ },
+ "min_depth": 0.3888712957484126,
+ "u_range_after_0.3s": [
+  1.5597796445950771,
+  2.5062107785779255
+ ],
+ "green_law": {
+  "A_in_mm": 4.995119570909701,
+  "A_new_mm": 6.2508826528602235,
+  "green_mm": 6.281030333725338,
+  "ratio_new": 1.2513980024149505
+ }
+}
